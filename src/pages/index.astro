@@ -3,5 +3,98 @@ import PageLayout from "../layouts/PageLayout.astro"
 ---
 
 <PageLayout>
-    <h1>Myles Forrest</h1>
+    <div class="container mx-auto p-4">
+        <header class="font-bold">
+            <h1 class="text-4xl">Myles Forrest</h1>
+        </header>
+
+        <main>
+            <section class="ml-4" aria-labelledby="summary">
+                <h2 id="summary" class="text-3xl">Summary</h2>
+            </section>
+
+            <section class="ml-4" aria-labelledby="experience">
+                <h2 id="experience" class="text-3xl">Experience</h2>
+            </section>
+
+            <section class="ml-4" aria-labelledby="certifications">
+                <h2 id="certifications" class="text-3xl">Certifications</h2>
+
+                <ul class="ml-4 grid gap-y-4 md:grid-cols-2">
+                    <li class="flex gap-x-4">
+                        <img src="/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999_badge.png" width="96"
+                             alt="Adobe Certified Professional - Adobe Commerce Developer"/>
+                        <p>Adobe Certified Professional<br/>
+                            Adobe Commerce Developer<br/>
+                            <a class="inline-flex items-center"
+                               href="https://certification.adobe.com/credential/verify/c6636a57-b7a1-4e98-9a86-af0024117251">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     fill="none"
+                                     viewBox="0 0 24 24"
+                                     stroke-width="1.5"
+                                     stroke="currentColor"
+                                     class="size-4">
+                                    <path stroke-linecap="round"
+                                          stroke-linejoin="round"
+                                          d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                                </svg>
+                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
+                            </a>
+                        </p>
+                    </li>
+
+                    <li class="flex gap-x-4">
+                        <img src="/64c8be78-18d1-46d7-94c3-739ec0af3d26_badge.png" width="96"
+                             alt="Adobe Certified Professional - Adobe Commerce Front End Developer"/>
+                        <p>Adobe Certified Expert<br/>
+                            Adobe Commerce Front End Developer<br/>
+                            <a class="inline-flex items-center"
+                               href="https://certification.adobe.com/credential/verify/64c8be78-18d1-46d7-94c3-739ec0af3d26">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     fill="none"
+                                     viewBox="0 0 24 24"
+                                     stroke-width="1.5"
+                                     stroke="currentColor"
+                                     class="size-4">
+                                    <path stroke-linecap="round"
+                                          stroke-linejoin="round"
+                                          d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                                </svg>
+                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
+                            </a>
+                        </p>
+                    </li>
+
+                    <li class="flex gap-x-4">
+                        <img src="/c6636a57-b7a1-4e98-9a86-af0024117251_badge.png" width="96"
+                             alt="Adobe Certified Expert - Adobe Commerce Developer"/>
+                        <p>Adobe Certified Expert<br/>
+                            Adobe Commerce Developer<br/>
+                            <a class="inline-flex items-center"
+                               href="https://certification.adobe.com/credential/verify/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999">
+                                <svg xmlns="http://www.w3.org/2000/svg"
+                                     fill="none"
+                                     viewBox="0 0 24 24"
+                                     stroke-width="1.5"
+                                     stroke="currentColor"
+                                     class="size-4">
+                                    <path stroke-linecap="round"
+                                          stroke-linejoin="round"
+                                          d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"/>
+                                </svg>
+                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
+                            </a>
+                        </p>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="ml-4" aria-labelledby="skills">
+                <h2 id="skills" class="text-3xl">Skills</h2>
+            </section>
+        </main>
+
+        <footer>
+        </footer>
+    </div>
 </PageLayout>
