@@ -10,9 +10,9 @@ const {employer, title, start, end} = Astro.props;
 ---
 
 <li>
-    <h3><span class="italic">{title}</span>, <span class="font-bold">{employer}</span></h3>
+    <h3><span class="font-bold">{title}</span>, <span class="italic">{employer}</span></h3>
     <div>{start} to {end}</div>
-    <div class="ml-8">
+    <div class="ml-4">
         <ul class="list-disc">
             <slot/>
         </ul>

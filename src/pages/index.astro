@@ -5,7 +5,7 @@ import Experience from "../components/Experience.astro";
 ---
 
 <PageLayout>
-    <div class="container mx-auto p-4">
+    <div class="container mx-auto p-4 md:p-0">
         <header>
             <h1 class="text-2xl font-bold">Myles Forrest</h1>
             <div class="font-bold">Senior Developer & Solution Architect</div>
@@ -13,23 +13,21 @@ import Experience from "../components/Experience.astro";
         </header>
 
         <main>
-            <section class="ml-4 mt-4" aria-labelledby="summary">
+            <section class="mt-4" aria-labelledby="summary">
                 <h2 id="summary" class="text-2xl">Summary</h2>
 
-                <div class="ml-4">
-                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elementum gravida nibh, id ultrices
-                        orci placerat quis. Quisque lectus odio, fringilla et molestie a, pretium sed diam. Etiam non
-                        sagittis justo. Sed maximus odio non est iaculis, quis fringilla sem fermentum. Praesent
-                        condimentum sapien diam, eu facilisis purus aliquam aliquet. Nulla quis blandit diam. Fusce
-                        pellentesque tempor placerat. Fusce volutpat ex nec sodales dictum.</p>
-                </div>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis elementum gravida nibh, id ultrices
+                    orci placerat quis. Quisque lectus odio, fringilla et molestie a, pretium sed diam. Etiam non
+                    sagittis justo. Sed maximus odio non est iaculis, quis fringilla sem fermentum. Praesent
+                    condimentum sapien diam, eu facilisis purus aliquam aliquet. Nulla quis blandit diam. Fusce
+                    pellentesque tempor placerat. Fusce volutpat ex nec sodales dictum.</p>
             </section>
 
-            <div class="grid md:grid-cols-2 gap-x-4">
-                <section class="ml-4 mt-4" aria-labelledby="experience">
+            <div class="mt-4 grid md:grid-cols-2">
+                <section aria-labelledby="experience">
                     <h2 id="experience" class="text-2xl">Experience</h2>
 
-                    <ol class="ml-4 grid gap-y-4">
+                    <ol class="grid gap-y-4">
                         <Experience employer="Bighorn Web Solutions" title="Solution Architect" start="Apr, 2025"
                                     end="Dec, 2026">
                             <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu lacus nulla. Duis
@@ -70,20 +68,20 @@ import Experience from "../components/Experience.astro";
                     </ol>
                 </section>
 
-                <section class="ml-4 mt-4" aria-labelledby="projects">
+                <section aria-labelledby="projects">
                     <h2 id="projects" class="text-2xl">Projects</h2>
                 </section>
             </div>
 
-            <div class="grid md:grid-cols-2 gap-x-4">
-                <section class="ml-4 mt-4" aria-labelledby="skills">
+            <div class="mt-4 grid md:grid-cols-2">
+                <section aria-labelledby="skills">
                     <h2 id="skills" class="text-2xl">Skills</h2>
                 </section>
 
-                <section class="ml-4 mt-4" aria-labelledby="certifications">
+                <section aria-labelledby="certifications">
                     <h2 id="certifications" class="text-2xl">Certifications</h2>
 
-                    <ul class="ml-4 grid gap-y-4">
+                    <ul>
                         <SimpleCertification type="Adobe Certified Professional" name="Adobe Commerce Developer"/>
                         <SimpleCertification type="Adobe Certified Expert" name="Adobe Commerce Developer"/>
                         <SimpleCertification type="Adobe Certified Expert" name="Adobe Commerce Front End Developer"/>
