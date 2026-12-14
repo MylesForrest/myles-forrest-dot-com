@@ -1,0 +1,25 @@
+---
+import ArrowTopRightOnSquare from "astro-heroicons/mini/ArrowTopRightOnSquare.astro"
+
+interface Props {
+    type: string;
+    name: string;
+    badgeImage: string;
+    verifyUrl: string;
+}
+
+const {type, name, badgeImage, verifyUrl} = Astro.props;
+const badgeImageAlt = type + ' - ' + name;
+---
+
+<li class="flex gap-x-4">
+    <img class="w-24 h-24" src={badgeImage} alt={badgeImageAlt}/>
+    <div>
+        <div>{type}</div>
+        <div>{name}</div>
+        <a class="inline-flex items-center" href={verifyUrl}>
+            <ArrowTopRightOnSquare class="size-4"/>
+            <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
+        </a>
+    </div>
+</li>

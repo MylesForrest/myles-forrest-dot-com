@@ -1,6 +1,6 @@
 ---
-import ArrowTopRightOnSquare from "astro-heroicons/mini/ArrowTopRightOnSquare.astro"
 import PageLayout from "../layouts/PageLayout.astro"
+import Certification from "../components/Certification.astro";
 ---
 
 <PageLayout>
@@ -18,48 +18,25 @@ import PageLayout from "../layouts/PageLayout.astro"
                 <h2 id="experience" class="text-3xl">Experience</h2>
             </section>
 
+            <section class="ml-4" aria-labelledby="projects">
+                <h2 id="experience" class="text-3xl">Projects</h2>
+            </section>
+
             <section class="ml-4" aria-labelledby="certifications">
                 <h2 id="certifications" class="text-3xl">Certifications</h2>
 
-                <ul class="ml-4 grid gap-y-4 md:grid-cols-2">
-                    <li class="flex gap-x-4">
-                        <img src="/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999_badge.png" width="96"
-                             alt="Adobe Certified Professional - Adobe Commerce Developer"/>
-                        <p>Adobe Certified Professional<br/>
-                            Adobe Commerce Developer<br/>
-                            <a class="inline-flex items-center"
-                               href="https://certification.adobe.com/credential/verify/c6636a57-b7a1-4e98-9a86-af0024117251">
-                                <ArrowTopRightOnSquare class="size-4"/>
-                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
-                            </a>
-                        </p>
-                    </li>
+                <ul class="ml-4 grid gap-y-4 md:grid-cols-3">
+                    <Certification type="Adobe Certified Professional" name="Adobe Commerce Developer"
+                                   badgeImage="/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999_badge.png"
+                                   verifyUrl="https://certification.adobe.com/credential/verify/c6636a57-b7a1-4e98-9a86-af0024117251"/>
 
-                    <li class="flex gap-x-4">
-                        <img src="/64c8be78-18d1-46d7-94c3-739ec0af3d26_badge.png" width="96"
-                             alt="Adobe Certified Professional - Adobe Commerce Front End Developer"/>
-                        <p>Adobe Certified Expert<br/>
-                            Adobe Commerce Front End Developer<br/>
-                            <a class="inline-flex items-center"
-                               href="https://certification.adobe.com/credential/verify/64c8be78-18d1-46d7-94c3-739ec0af3d26">
-                                <ArrowTopRightOnSquare class="size-4"/>
-                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
-                            </a>
-                        </p>
-                    </li>
+                    <Certification type="Adobe Certified Expert" name="Adobe Commerce Developer"
+                                   badgeImage="/c6636a57-b7a1-4e98-9a86-af0024117251_badge.png"
+                                   verifyUrl="https://certification.adobe.com/credential/verify/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999"/>
 
-                    <li class="flex gap-x-4">
-                        <img src="/c6636a57-b7a1-4e98-9a86-af0024117251_badge.png" width="96"
-                             alt="Adobe Certified Expert - Adobe Commerce Developer"/>
-                        <p>Adobe Certified Expert<br/>
-                            Adobe Commerce Developer<br/>
-                            <a class="inline-flex items-center"
-                               href="https://certification.adobe.com/credential/verify/1a7bd2ff-8f7b-4539-b6e7-7d14d7409999">
-                                <ArrowTopRightOnSquare class="size-4"/>
-                                <span class="pl-1 text-blue-600 hover:text-blue-800 underline">Verify</span>
-                            </a>
-                        </p>
-                    </li>
+                    <Certification type="Adobe Certified Expert" name="Adobe Commerce Front End Developer"
+                                   badgeImage="/64c8be78-18d1-46d7-94c3-739ec0af3d26_badge.png"
+                                   verifyUrl="https://certification.adobe.com/credential/verify/64c8be78-18d1-46d7-94c3-739ec0af3d26"/>
                 </ul>
             </section>
 
