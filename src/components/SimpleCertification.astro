@@ -1,0 +1,19 @@
+---
+interface Props {
+    type: string;
+    name: string;
+}
+
+const {type, name} = Astro.props;
+---
+
+<li class="block md:hidden">
+    <div>
+        <div>{type}</div>
+        <div class="pl-4">{name}</div>
+    </div>
+</li>
+
+<li class="hidden md:block">
+    {type} - {name}
+</li>
